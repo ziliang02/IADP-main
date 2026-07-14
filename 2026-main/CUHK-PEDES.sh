@@ -46,7 +46,7 @@ DECODER_LAYERS=4
 DECODER_DROPOUT=0
 CMT_DEPTH=4
 SGM_WEIGHT=1
-MASK_RATIO=0.75
+MASK_RATIO=0.8
 MIRM_WEIGHT=0.5
 
 # ----------------------------------------------------------------------------
