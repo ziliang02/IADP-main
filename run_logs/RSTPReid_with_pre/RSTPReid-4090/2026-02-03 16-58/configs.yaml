@@ -34,7 +34,7 @@ lrscheduler: cosine
 mae_weight: 0.5
 margin: 0.1
 mars_warmup_epochs: 0
-mask_ratio: 0.25
+mask_ratio: 0.3
 milestones:
 - 20
 - 50
