@@ -1,0 +1,59 @@
+{
+  "dataset": "RSTPReid",
+  "fusion_weights": {
+    "bge": 0.63,
+    "tse": 0.37
+  },
+  "keywords": {
+    "Footwear": "\\b(?:shoes?|sneakers?|boots?)\\b",
+    "Eyewear": "\\b(?:glasses|sunglasses)\\b",
+    "Headwear": "\\b(?:hats?|caps?)\\b",
+    "Bag": "\\b(?:bags?|handbags?|backpacks?|purses?)\\b",
+    "Accessory": "\\b(?:watches|watch|belts?|scarves|scarf|logos?|necklaces?|gloves?|phones?)\\b"
+  },
+  "overall": {
+    "n": 2000,
+    "R1": 69.05000305175781,
+    "mAP": 52.93718719482422,
+    "name": "All"
+  },
+  "small_object": {
+    "n": 1760,
+    "R1": 68.46590423583984,
+    "mAP": 53.3475227355957,
+    "name": "Small-object"
+  },
+  "categories": [
+    {
+      "n": 1299,
+      "R1": 65.97382354736328,
+      "mAP": 52.47073745727539,
+      "name": "Footwear"
+    },
+    {
+      "n": 391,
+      "R1": 71.61125183105469,
+      "mAP": 51.09272766113281,
+      "name": "Eyewear"
+    },
+    {
+      "n": 272,
+      "R1": 79.77941131591797,
+      "mAP": 66.78343200683594,
+      "name": "Headwear"
+    },
+    {
+      "n": 791,
+      "R1": 70.67003631591797,
+      "mAP": 56.771366119384766,
+      "name": "Bag"
+    },
+    {
+      "n": 337,
+      "R1": 81.60237121582031,
+      "mAP": 59.46955108642578,
+      "name": "Accessory"
+    }
+  ],
+  "note": "Gallery is the full test image set. A query may belong to more than one category."
+}

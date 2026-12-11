@@ -1,0 +1,59 @@
+{
+  "dataset": "CUHK-PEDES",
+  "fusion_weights": {
+    "bge": 0.4,
+    "tse": 0.6
+  },
+  "keywords": {
+    "Footwear": "\\b(?:shoes?|sneakers?|boots?)\\b",
+    "Eyewear": "\\b(?:glasses|sunglasses)\\b",
+    "Headwear": "\\b(?:hats?|caps?)\\b",
+    "Bag": "\\b(?:bags?|handbags?|backpacks?|purses?)\\b",
+    "Accessory": "\\b(?:watches|watch|belts?|scarves|scarf|logos?|necklaces?|gloves?|phones?)\\b"
+  },
+  "overall": {
+    "n": 6156,
+    "R1": 75.47108459472656,
+    "mAP": 67.61007690429688,
+    "name": "All"
+  },
+  "small_object": {
+    "n": 4898,
+    "R1": 76.70478057861328,
+    "mAP": 68.6536636352539,
+    "name": "Small-object"
+  },
+  "categories": [
+    {
+      "n": 3518,
+      "R1": 76.3501968383789,
+      "mAP": 68.75834655761719,
+      "name": "Footwear"
+    },
+    {
+      "n": 615,
+      "R1": 81.30081176757812,
+      "mAP": 70.49485778808594,
+      "name": "Eyewear"
+    },
+    {
+      "n": 194,
+      "R1": 88.14432525634766,
+      "mAP": 83.62633514404297,
+      "name": "Headwear"
+    },
+    {
+      "n": 2135,
+      "R1": 82.20140075683594,
+      "mAP": 72.24838256835938,
+      "name": "Bag"
+    },
+    {
+      "n": 513,
+      "R1": 84.99024963378906,
+      "mAP": 73.33128356933594,
+      "name": "Accessory"
+    }
+  ],
+  "note": "Gallery is the full test image set. A query may belong to more than one category."
+}
