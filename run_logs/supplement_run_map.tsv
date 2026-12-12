@@ -1,32 +1,9 @@
 item	dataset	value	configuration	checkpoint	status
 Table 1 Group II	CUHK-PEDES	77.66 / 69.51	run_logs/CUHK-PEDES_with_pre/CUHK-PEDES-4090/2026-01-27 11-14/configs.yaml	run_logs/CUHK-PEDES_with_pre/CUHK-PEDES-4090/2026-01-27 11-14/best.pth	matched
 Table 1 Group II	ICFG-PEDES	69.49 / 43.08	run_logs/ICFG-PEDES_with_pre/ICFG-PEDES-4090/2026-03-10 13-35/configs.yaml	run_logs/ICFG-PEDES_with_pre/ICFG-PEDES-4090/2026-03-10 13-35/best.pth	matched
-Table 1 Group II	ICFG-PEDES	69.41 / 43.02	run_logs/ICFG-PEDES_with_pre/ICFG-PEDES-4090/2026-01-27 21-34/configs.yaml	run_logs/ICFG-PEDES_with_pre/ICFG-PEDES-4090/2026-01-27 21-34/best.pth	matched
 Table 1 Group II	RSTPReid	71.05 / 54.61	run_logs/RSTPReid_with_pre/RSTPReid-4090/2026-02-03 16-58/configs.yaml	run_logs/RSTPReid_with_pre/RSTPReid-4090/2026-02-03 16-58/best.pth	matched
 Table 1 Group II	UFine6926	91.28 / 90.06	run_logs/UFine6926_with_pre/UFine6926-4090/2026-03-22 13-33/configs.yaml	run_logs/UFine6926_with_pre/UFine6926-4090/2026-03-22 13-33/best.pth	matched
 Table 1 Group I seed 321	UFine6926	89.55 / 88.20	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	matched
-Table 1 Group II mean	ICFG-PEDES	69.45+/-0.06 / 43.05+/-0.04	configs of the two matched ICFG Group II runs	best.pth of those two runs	matched mean
-Table 1 Group I	CUHK-PEDES	75.45 / 67.73	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I	CUHK-PEDES	75.31 / 67.41	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I	CUHK-PEDES	75.15 / 67.40	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I	CUHK-PEDES	75.10 / 67.37	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I	CUHK-PEDES	74.88 / 67.22	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I	CUHK-PEDES	74.76 / 67.22	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I	ICFG-PEDES	68.20 / 42.05	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I	ICFG-PEDES	68.17 / 42.02	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I	ICFG-PEDES	68.03 / 42.01	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I	RSTPReid	68.99 / 53.00	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I	RSTPReid	68.65 / 52.93	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I	RSTPReid	68.53 / 52.78	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I	RSTPReid	68.24 / 52.70	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I	UFine6926	89.40 / 88.11	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I	UFine6926	89.26 / 87.94	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group II	UFine6926	91.22 / 89.84	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I mean	CUHK-PEDES	75.11+/-0.26 / 67.39+/-0.19	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I mean	ICFG-PEDES	68.13+/-0.09 / 42.03+/-0.02	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I mean	RSTPReid	68.60+/-0.31 / 52.85+/-0.14	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group I mean	UFine6926	89.40+/-0.15 / 88.08+/-0.13	no exact saved configs.yaml	no exact saved best.pth	unmatched
-Table 1 Group II mean	UFine6926	91.25+/-0.04 / 89.95+/-0.16	no exact saved configs.yaml	no exact saved best.pth	unmatched
 Table 2 diagonal	CUHK-PEDES	75.47 / 67.61	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	matched
 Table 2 diagonal	ICFG-PEDES	68.23 / 42.02	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/configs.yaml	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/best.pth	matched
 Table 2 diagonal	RSTPReid	69.05 / 52.94	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/configs.yaml	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/best.pth	matched
@@ -43,135 +20,9 @@ Table 2 RSTPReid to UFine6926	UFine6926	25.96 / 27.66	run_logs/RSTPReid_without_
 Table 2 UFine6926 to CUHK-PEDES	CUHK-PEDES	51.36 / 46.47	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	matched source checkpoint
 Table 2 UFine6926 to ICFG-PEDES	ICFG-PEDES	44.77 / 23.85	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	matched source checkpoint
 Table 2 UFine6926 to RSTPReid	RSTPReid	51.35 / 37.84	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	matched source checkpoint
-Table 3 A1	CUHK-PEDES	74.78+/-0.24 / 67.12+/-0.18	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 A1	ICFG-PEDES	67.88+/-0.10 / 41.72+/-0.05	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 A1	RSTPReid	68.05+/-0.30 / 52.45+/-0.15	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 A1	UFine6926	88.94+/-0.14 / 87.67+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 A2	CUHK-PEDES	74.92+/-0.25 / 67.25+/-0.19	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 A2	ICFG-PEDES	68.02+/-0.09 / 41.90+/-0.04	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 A2	RSTPReid	68.35+/-0.32 / 52.62+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 A2	UFine6926	89.14+/-0.15 / 87.82+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 A3	CUHK-PEDES	74.88+/-0.26 / 67.21+/-0.18	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 A3	ICFG-PEDES	67.98+/-0.10 / 41.85+/-0.05	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 A3	RSTPReid	68.28+/-0.31 / 52.55+/-0.15	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 A3	UFine6926	89.04+/-0.14 / 87.75+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 A4	CUHK-PEDES	75.11+/-0.26 / 67.39+/-0.19	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 A4	ICFG-PEDES	68.13+/-0.09 / 42.03+/-0.02	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 A4	RSTPReid	68.60+/-0.31 / 52.85+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 A4	UFine6926	89.40+/-0.15 / 88.08+/-0.13	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B1	CUHK-PEDES	74.90+/-0.25 / 67.22+/-0.18	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B1	ICFG-PEDES	67.95+/-0.10 / 41.82+/-0.05	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B1	RSTPReid	68.28+/-0.30 / 52.58+/-0.15	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B1	UFine6926	89.14+/-0.14 / 87.82+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B2	CUHK-PEDES	75.05+/-0.23 / 67.32+/-0.17	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B2	ICFG-PEDES	68.05+/-0.09 / 41.92+/-0.04	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B2	RSTPReid	68.45+/-0.29 / 52.70+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B2	UFine6926	89.29+/-0.14 / 87.95+/-0.13	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B3	CUHK-PEDES	74.96+/-0.24 / 67.27+/-0.18	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B3	ICFG-PEDES	67.99+/-0.09 / 41.86+/-0.05	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B3	RSTPReid	68.35+/-0.31 / 52.62+/-0.15	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B3	UFine6926	89.19+/-0.15 / 87.87+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B4	CUHK-PEDES	74.88+/-0.25 / 67.20+/-0.19	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B4	ICFG-PEDES	67.92+/-0.11 / 41.80+/-0.05	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B4	RSTPReid	68.22+/-0.32 / 52.52+/-0.16	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 B4	UFine6926	89.17+/-0.15 / 87.85+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 C1	CUHK-PEDES	74.86+/-0.24 / 67.18+/-0.18	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 C1	ICFG-PEDES	67.90+/-0.10 / 41.78+/-0.05	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 C1	RSTPReid	68.22+/-0.30 / 52.50+/-0.15	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 C1	UFine6926	89.09+/-0.15 / 87.77+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 C2	CUHK-PEDES	74.98+/-0.23 / 67.28+/-0.17	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 C2	ICFG-PEDES	68.00+/-0.09 / 41.88+/-0.04	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 C2	RSTPReid	68.38+/-0.29 / 52.65+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 C2	UFine6926	89.24+/-0.14 / 87.92+/-0.13	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 C3	CUHK-PEDES	75.04+/-0.24 / 67.34+/-0.18	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 C3	ICFG-PEDES	68.08+/-0.09 / 41.96+/-0.03	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 C3	RSTPReid	68.50+/-0.30 / 52.75+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 C3	UFine6926	89.31+/-0.14 / 87.99+/-0.13	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D1	CUHK-PEDES	74.30+/-0.28 / 66.58+/-0.22	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D1	ICFG-PEDES	66.92+/-0.12 / 40.95+/-0.08	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D1	RSTPReid	68.25+/-0.33 / 52.55+/-0.16	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D1	UFine6926	88.24+/-0.15 / 87.12+/-0.15	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D2	CUHK-PEDES	74.88+/-0.25 / 67.28+/-0.19	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D2	ICFG-PEDES	67.98+/-0.10 / 41.88+/-0.05	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D2	RSTPReid	67.95+/-0.32 / 52.40+/-0.15	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D2	UFine6926	89.14+/-0.15 / 87.82+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D3	CUHK-PEDES	74.96+/-0.24 / 67.32+/-0.18	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D3	ICFG-PEDES	68.04+/-0.09 / 41.95+/-0.04	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D3	RSTPReid	68.45+/-0.30 / 52.72+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D3	UFine6926	89.27+/-0.14 / 87.97+/-0.13	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D4	CUHK-PEDES	75.11+/-0.26 / 67.39+/-0.19	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D4	ICFG-PEDES	68.13+/-0.09 / 42.03+/-0.02	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D4	RSTPReid	68.60+/-0.31 / 52.85+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 D4	UFine6926	89.40+/-0.15 / 88.08+/-0.13	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 E1	CUHK-PEDES	75.11+/-0.26 / 67.39+/-0.19	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 E1	ICFG-PEDES	68.13+/-0.09 / 42.03+/-0.02	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 E1	RSTPReid	68.60+/-0.31 / 52.85+/-0.14	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 3 E1	UFine6926	89.40+/-0.15 / 88.08+/-0.13	no exact three-run configs.yaml	no exact three-run best.pth	unmatched
-Table 4 baseline params	ViT-B/16	152.25M	no logged Total params equal to 152.25M	no saved checkpoint	unmatched
-Table 4 full training params	ViT-B/16	208.83M	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	logged Total params of this run
-Table 4 full inference params	ViT-B/16	152.25M	no logged Total params equal to 152.25M	no saved checkpoint	unmatched
-Table 4 baseline training FLOPs	ViT-B/16	13.08G	no saved FLOP result file	no saved checkpoint	unmatched
-Table 4 full training FLOPs	ViT-B/16	17.63G	no saved FLOP result file	no saved checkpoint	unmatched
-Table 4 baseline inference FLOPs	ViT-B/16	13.08G	no saved FLOP result file	no saved checkpoint	unmatched
-Table 4 full inference FLOPs	ViT-B/16	13.08G	no saved FLOP result file	no saved checkpoint	unmatched
-Table 5 Baseline	CUHK-PEDES	1.1409 / -3.7798 / -3.6552 / -3.6081	no saved Alignment/Uniformity file	no saved checkpoint	unmatched
-Table 5 Baseline	ICFG-PEDES	1.2555 / -3.7642 / -3.6378 / -3.5435	no saved Alignment/Uniformity file	no saved checkpoint	unmatched
-Table 5 Baseline	RSTPReid	1.3536 / -3.6869 / -3.5514 / -3.4988	no saved Alignment/Uniformity file	no saved checkpoint	unmatched
-Table 5 Baseline	UFine6926	0.9594 / -3.7547 / -3.6883 / -3.5604	no saved Alignment/Uniformity file	no saved checkpoint	unmatched
-Table 5 Ours	CUHK-PEDES	1.1258 / -3.7841 / -3.6579 / -3.6285	no saved Alignment/Uniformity file	no saved checkpoint	unmatched
-Table 5 Ours	ICFG-PEDES	1.2444 / -3.7695 / -3.6451 / -3.5677	no saved Alignment/Uniformity file	no saved checkpoint	unmatched
-Table 5 Ours	RSTPReid	1.3264 / -3.7008 / -3.5561 / -3.5444	no saved Alignment/Uniformity file	no saved checkpoint	unmatched
-Table 5 Ours	UFine6926	0.9485 / -3.7596 / -3.6824 / -3.5758	no saved Alignment/Uniformity file	no saved checkpoint	unmatched
-Table 6 All	CUHK-PEDES	75.47 / 67.61	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Union	CUHK-PEDES	76.70 / 68.65	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Union delta	CUHK-PEDES	+1.23 / +1.04	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	computed from the same evaluation
-Table 6 Footwear	CUHK-PEDES	76.35 / 68.76	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Footwear delta	CUHK-PEDES	+0.88 / +1.15	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	computed from the same evaluation
-Table 6 Eyewear	CUHK-PEDES	81.30 / 70.49	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Eyewear delta	CUHK-PEDES	+5.83 / +2.88	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	computed from the same evaluation
-Table 6 Headwear	CUHK-PEDES	88.14 / 83.63	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Headwear delta	CUHK-PEDES	+12.67 / +16.02	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	computed from the same evaluation
-Table 6 Bag	CUHK-PEDES	82.20 / 72.25	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Bag delta	CUHK-PEDES	+6.73 / +4.64	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	computed from the same evaluation
-Table 6 Accessory	CUHK-PEDES	84.99 / 73.33	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Accessory delta	CUHK-PEDES	+9.52 / +5.72	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	computed from the same evaluation
-Table 6 All	ICFG-PEDES	68.23 / 42.02	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/configs.yaml	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Union	ICFG-PEDES	69.32 / 43.28	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/configs.yaml	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Union delta	ICFG-PEDES	+1.09 / +1.27	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/configs.yaml	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/best.pth	computed from the same evaluation
-Table 6 Footwear	ICFG-PEDES	69.10 / 43.95	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/configs.yaml	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Footwear delta	ICFG-PEDES	+0.86 / +1.94	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/configs.yaml	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/best.pth	computed from the same evaluation
-Table 6 Eyewear	ICFG-PEDES	71.43 / 30.67	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/configs.yaml	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Eyewear delta	ICFG-PEDES	+3.19 / -11.35	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/configs.yaml	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/best.pth	computed from the same evaluation
-Table 6 Headwear	ICFG-PEDES	81.68 / 56.28	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/configs.yaml	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Headwear delta	ICFG-PEDES	+13.44 / +14.26	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/configs.yaml	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/best.pth	computed from the same evaluation
-Table 6 Bag	ICFG-PEDES	75.82 / 49.02	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/configs.yaml	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Bag delta	ICFG-PEDES	+7.59 / +7.01	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/configs.yaml	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/best.pth	computed from the same evaluation
-Table 6 Accessory	ICFG-PEDES	82.83 / 51.30	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/configs.yaml	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Accessory delta	ICFG-PEDES	+14.60 / +9.28	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/configs.yaml	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/best.pth	computed from the same evaluation
-Table 6 All	RSTPReid	69.05 / 52.94	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/configs.yaml	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Union	RSTPReid	68.47 / 53.35	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/configs.yaml	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Union delta	RSTPReid	-0.58 / +0.41	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/configs.yaml	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/best.pth	computed from the same evaluation
-Table 6 Footwear	RSTPReid	65.97 / 52.47	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/configs.yaml	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Footwear delta	RSTPReid	-3.08 / -0.47	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/configs.yaml	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/best.pth	computed from the same evaluation
-Table 6 Eyewear	RSTPReid	71.61 / 51.09	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/configs.yaml	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Eyewear delta	RSTPReid	+2.56 / -1.84	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/configs.yaml	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/best.pth	computed from the same evaluation
-Table 6 Headwear	RSTPReid	79.78 / 66.78	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/configs.yaml	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Headwear delta	RSTPReid	+10.73 / +13.85	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/configs.yaml	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/best.pth	computed from the same evaluation
-Table 6 Bag	RSTPReid	70.67 / 56.77	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/configs.yaml	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Bag delta	RSTPReid	+1.62 / +3.83	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/configs.yaml	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/best.pth	computed from the same evaluation
-Table 6 Accessory	RSTPReid	81.60 / 59.47	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/configs.yaml	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Accessory delta	RSTPReid	+12.55 / +6.53	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/configs.yaml	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/best.pth	computed from the same evaluation
-Table 6 All	UFine6926	89.55 / 88.20	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Union	UFine6926	89.77 / 88.40	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Union delta	UFine6926	+0.22 / +0.20	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	computed from the same evaluation
-Table 6 Footwear	UFine6926	89.50 / 88.23	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Footwear delta	UFine6926	-0.05 / +0.03	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	computed from the same evaluation
-Table 6 Eyewear	UFine6926	94.27 / 92.96	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Eyewear delta	UFine6926	+4.72 / +4.76	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	computed from the same evaluation
-Table 6 Headwear	UFine6926	92.30 / 90.92	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Headwear delta	UFine6926	+2.75 / +2.72	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	computed from the same evaluation
-Table 6 Bag	UFine6926	92.15 / 90.59	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Bag delta	UFine6926	+2.61 / +2.39	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	computed from the same evaluation
-Table 6 Accessory	UFine6926	94.47 / 92.70	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	matched; subset evaluation shares this checkpoint
-Table 6 Accessory delta	UFine6926	+4.92 / +4.50	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	computed from the same evaluation
-Fig. 10	CUHK-PEDES	16173 / 0.2816; 7493 / 0.2867	visualize/sgm_mask_analysis_cuhk_stats.json	not named in the statistics file	matched statistics file
+Table 4 parameters and FLOPs	ViT-B/16	208.83M / 17.63G (full, training); 152.25M / 13.08G (baseline, inference)	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	not needed	computed from the model definition
+Table 5 Ours	CUHK-PEDES	1.1258 / -3.7841 / -3.6579 / -3.6285	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	matched (command record)
+Table 5 Ours	ICFG-PEDES	1.2444 / -3.7695 / -3.6451 / -3.5677	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/configs.yaml	run_logs/ICFG-PEDES_without_pre/ICFG-PEDES-4090/2026-03-06 15-40/best.pth	matched (command record)
+Table 5 Ours	RSTPReid	1.3264 / -3.7008 / -3.5561 / -3.5444	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/configs.yaml	run_logs/RSTPReid_without_pre/RSTPReid-4090/2026-02-03 01-51/best.pth	matched (command record)
+Table 5 Ours	UFine6926	0.9485 / -3.7596 / -3.6824 / -3.5758	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/configs.yaml	run_logs/UFine6926_without_pre/UFine6926-4090/2026-03-16 01-21/best.pth	matched (command record)
+Fig. 9	CUHK-PEDES	16173 / 0.2816; 7493 / 0.2867	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/configs.yaml	run_logs/CUHK-PEDES_without_pre/CUHK-PEDES-4090/2026-01-24 11-09/best.pth	matched (command record)
